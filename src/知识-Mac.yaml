@@ -1,0 +1,240 @@
+$schema: Dialog
+
+对话:
+  标题: 爬取网页视频
+
+  大纲列表:
+    - 标题: 1. Python 运行环境安装
+      等级: 1
+    - 标题: 2. ffmpeg 库安装
+      等级: 1
+    - 标题: 3. you-get 模块安装
+      等级: 1
+    - 标题: 4. 爬取网页视频
+      等级: 1
+
+      
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:   
+
+    - 大纲:
+        标题: 1. Python 运行环境安装
+        等级: 1
+    - 发言:
+        谁: 吴枫
+        说:
+        - 在运行之前必须安装 Python ，确保为 Python 3.2 或更高版本。
+        - 可以去 <a href="https://www.python.org/downloads/windows/" target="_blank"><strong><font color=0000FF>Python 官网</strong></font></a>下载。
+        - 如果遇到问题，可以在本订阅平台的 <a href="https://cleword.cn/system/public/shrFABYPmQJZJ5GNDjfMVbKM" target="_blank"><strong><font color=0000FF>Python 安装秘籍</strong></font></a> 里查看教程。
+    - 大纲:
+        标题: 2. ffmpeg 库安装
+        等级: 1
+    - 发言:
+        谁: 吴枫
+        说:
+        - ffmpeg 是本案例所依赖的模块库，它可以用来记录、转换数字音频、视频。
+        - 有了它，就能防止我们爬取的视频出现**音画分离**等错误。
+        - 如果你想要更多信息，可以点击<a href="http://ffmpeg.org/download.html" target="_blank"><strong><font color=0000FF>官网</strong></font></a>了解。
+        - 要安装 ffmpeg ，我们首先要点击上方的**官网链接**下载安装包。
+    - 图片: 
+        地址: https://res.pandateacher.com/ZNLFM9L81674098142261.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 进入下载界面后，我们点击图中所示的链接下载安装包。
+    - 图片: 
+        地址: https://res.pandateacher.com/CCRDHHBL1674098145035.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 在等待的间隙，我们先为后续的**系统配置**做一些准备。
+        - 在桌面新建一个**文件夹**，并将其命名为 **ffmpeg** ，我们会将**安装包**存放在其中。
+    - 图片: 
+        地址: https://res.pandateacher.com/YHCCFIKG1674098143381.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 接下来在浏览器右上角找到**下载好的文件**，并选择在访达中显示。
+    - 图片: 
+        地址: https://res.pandateacher.com/5QO5T39N1674098138596.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 在访达中**双击文件**解压，然后将解压后的文件拖入刚刚准备好的【ffmpeg】文件夹。
+    - 图片: 
+        地址: https://res.pandateacher.com/3IEBPX4F1674098138794.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 在配置之前，我们需要**双击**文件，看它能否成功运行。
+    - 图片: 
+        地址: https://res.pandateacher.com/YRHI8KBC1674098139105.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 如果运行成功，会弹出终端如上图所示。
+        - 你运行成功了吗？
+    - 单选:
+        选项:
+        - 成功了
+        - 没有
+    - 匹配:
+
+      - 模式: 成功了
+        内容:
+        - 发言:
+            谁: 吴枫
+            说:
+            - 那今天将会开启新的学习模式，希望你会有所收获。
+      - 模式: 没有
+        内容:
+        - 发言:
+            谁: 吴枫
+            说:
+            - 好的，你可能需要对电脑进行一些配置。
+        - 图片: 
+            地址: https://res.pandateacher.com/H92KYSC31674098140778.png
+        - 发言:
+            谁: 吴枫
+            说:
+            - 你的电脑是否如上图所示？
+        - 单选:
+            选项:
+            - 是
+            - 否
+        - 匹配:
+
+          - 模式: 是
+            内容:
+            - 发言:
+                谁: 吴枫
+                说:
+                - 好的，现在我来带你解决这个问题。
+                - 请在主页左上方点击**苹果按钮**，选择【系统偏好设置 -- 安全性与隐私】。
+            - 图片: 
+                地址: https://res.pandateacher.com/WBGZ9XNL1674098140849.png
+            - 发言:
+                谁: 吴枫
+                说:
+                - 进入其界面后，选择下方的【仍要打开】，并在弹窗中再次选择【打开】。
+            - 图片: 
+                地址: https://res.pandateacher.com/GQVMSV8C1674098142013.png
+            - 发言:
+                谁: 吴枫
+                说:
+                - 接下来会弹出下图的终端，这样你就确保 ffmpeg 运行成功了。
+            - 图片: 
+                地址: https://res.pandateacher.com/JSV7OOU71674098144922.png
+          - 模式: 否
+            内容:
+            - 发言:
+                谁: 吴枫
+                说:
+                - 检查是否在下载环节出现错误，如果无法解决，请联系你的助教老师。
+                - 待解决问题后，我们再继续接下来的操作。
+    - 发言:
+        谁: 吴枫
+        说:
+        - 现在我们在系统搜索框输入【terminal】打开终端。
+    - 图片:
+        地址: https://res.pandateacher.com/QRI9BPGY1674098140455.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 将 ffmepg 文件夹拖入终端，复制**文件路径**。
+    - 图片: 
+        地址: https://res.pandateacher.com/Y6K2XOJH1674100797145.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - |
+         复制后关闭这个终端，然后重新打开一个终端并**输入下方的指令**，按**回车键**打开配置文件。
+         ```python
+         open ~/.zshrc
+         ```
+    - 图片: 
+        地址: https://res.pandateacher.com/6QBT9YDU1674100797434.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - |
+         文件弹出后下滑到**最底部**，将下方指令粘贴上去。
+         ```python
+         # FFmpeg
+         export PATH=$PATH:/Users/edy/Desktop/ffmpeg
+         ```
+    - 发言:
+        谁: 吴枫
+        说:
+        - |
+         粘贴后关闭文件、终端，再次打开一个终端，输入下方**指令**并按**回车键**运行。
+         ```python
+         source ~/.zshrc
+         ```
+    - 图片: 
+        地址: https://res.pandateacher.com/3D8XLE7M1674100797240.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 现在我们就可以在任意终端使用ffmpeg了。
+ 
+    - 大纲:
+        标题: 3. you-get 模块安装
+        等级: 1
+    - 发言:
+        谁: 吴枫
+        说:
+        - 接下来是本案例所依赖的工具—— **you-get** 命令行程序，它能为我们提供便利的方式来下载网络上的媒体信息。
+        - 如果感兴趣，你可以点击<a href="https://github.com/soimort/you-get" target="_blank"><strong><font color=0000FF>官网</strong></font></a>自行了解更多信息。
+        - 在使用前，我们需要在计算机上安装对应的模块，下面跟我一起操作吧。
+        - |
+         打开一个新的终端，并输入以下指令，然后按回车键运行。
+         ```python
+         pip3 install you-get
+         ```
+    - 图片: 
+        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 如上图显示含有【successfully installed】字样的内容，即为安装成功。
+    - 大纲:
+        标题: 4. 爬取网页视频
+        等级: 1
+    - 发言:
+        谁: 吴枫
+        说:
+        - |
+         现在我们可以开始下载视频了，我为你准备了开头视频中的网页链接。
+         ```python
+         https://www.bilibili.com/bangumi/play/ss33981?from_spmid=666.8.hotlist.3
+         ```
+        - 但我们不需要将整个链接都贴在指令后面，只需要选取【?】之前的内容即可。
+        - |
+         复制下方指令，粘贴在**新的终端**并按**回车键**运行，就能将视频保存到本地了。
+         ```python
+         you-get https://www.bilibili.com/bangumi/play/ss33981
+         ```
+    - 图片: #替换
+        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - you-get 下载的文件默认存放位置为【用户文件夹】。
+        - 我们找到【此电脑--本地磁盘(C:)--用户】。
+    - 图片: #替换
+        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 然后找到以你所设置的**用户名称**命名的文件夹，双击打开它。
+    - 图片: #替换
+        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 现在你就能看到刚刚下载的视频了。
+    - 图片: #替换
+        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
