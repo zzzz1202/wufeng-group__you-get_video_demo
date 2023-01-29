@@ -217,24 +217,60 @@ $schema: Dialog
          ```python
          you-get https://www.bilibili.com/bangumi/play/ss33981
          ```
-    - 图片: #替换
-        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+        - 你成功下载视频了吗？
+    - 单选:
+        选项:
+        - 我成功了
+        - 没有
+
+    - 匹配:
+        - 模式: 我成功了
+          内容: 
+            - 发言:
+                谁: 吴枫
+                说:
+                - 太好了，现在就去找到刚才下载的视频吧。
+        - 模式: 没有
+          内容: 
+            - 发言:
+                谁: 吴枫
+                说:
+                - 你的报错是否如下图所示呢？
+            - 图片: 
+                地址: https://res.pandateacher.com/XQJCZJUT1674985827035.png
+            - 发言:
+                谁: 吴枫
+                说:
+                - 不用担心，我已经为你准备好了备选方案。
+                - ｜
+                 请你重新打开一个终端，输入下方任一代码。
+                 ```python
+                 you-get --insecure https://www.bilibili.com/bangumi/play/ep340226
+                 ```
+                 ```python
+                 you-get -k https://www.bilibili.com/bangumi/play/ep340226
+                 ```
+            - 图片: 
+                地址: https://res.pandateacher.com/EL1ZORTJ1674988593082.png
+            - 发言:
+                谁: 吴枫
+                说:
+                - 如果下载成功，则会如上图显示。
     - 发言:
         谁: 吴枫
         说:
         - you-get 下载的文件默认存放位置为【用户文件夹】。
-        - 我们找到【此电脑--本地磁盘(C:)--用户】。
-    - 图片: #替换
-        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+        - 我们在桌面找到【前往】，然后选择【前往文件夹】输入【/users】就能打开用户文件夹了。
+    - 图片: 
+        地址: https://res.pandateacher.com/95R3LQOC1674988603954.png
     - 发言:
         谁: 吴枫
         说:
-        - 然后找到以你所设置的**用户名称**命名的文件夹，双击打开它。
-    - 图片: #替换
-        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+        - 打开后你会看到的文件如下图所示。
+    - 图片: 
+        地址: https://res.pandateacher.com/WNHIDJ5D1674988599855.png
     - 发言:
         谁: 吴枫
         说:
-        - 现在你就能看到刚刚下载的视频了。
-    - 图片: #替换
-        地址: https://res.pandateacher.com/WDVNOCCG1674098143561.png
+          - 除了弹幕文件外，你会看到一个视频文件，通常为 flv 或 mp4 格式。
+          - 就这样，你想要的视频文件被存放在本地了，你可以对其进行**格式转换**，方便你后续的观看或处理。
