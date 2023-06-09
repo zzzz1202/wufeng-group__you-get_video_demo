@@ -1,7 +1,7 @@
 {
   "name": "搞定全网90%的视频下载",
   "description": "一条命令轻松下载各大平台视频！！解决下载素材的问题！",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
