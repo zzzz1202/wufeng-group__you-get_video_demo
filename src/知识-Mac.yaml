@@ -211,7 +211,7 @@ $schema: Dialog
         说:
         - 配置完成了，现在我们来看看怎么用 You-Get 下载某站视频吧。      
     - 图片: 
-        地址: https://res.pandateacher.com/ALQ3YKQS1677582483675.png   
+        地址: https://res.pandateacher.com/9SBLQT3H1686218018032.png   
 
     - 发言:
         谁: 吴枫
@@ -220,7 +220,7 @@ $schema: Dialog
         - |
          复制下方指令，粘贴在**新的终端**并按**回车键**运行，就能将视频保存到本地了。
          ```python
-         you-get https://www.bilibili.com/bangumi/play/ss33981
+         you-get https://www.bilibili.com/video/BV1dK4y1u7eS
          ```
         - 你成功下载视频了吗？
     - 单选:
@@ -247,7 +247,7 @@ $schema: Dialog
                 谁: 吴枫
                 说:
                 - 不用担心，我已经为你准备好了备选方案。
-                - ｜
+                - |
                  请你重新打开一个终端，输入下方任一代码。
                  ```python
                  you-get --insecure https://www.bilibili.com/bangumi/play/ep340226

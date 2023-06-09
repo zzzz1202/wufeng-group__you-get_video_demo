@@ -138,7 +138,7 @@ $schema: Dialog
         - 配置完成了，现在我们来看看怎么用 You-Get 下载某站视频吧。    
 
     - 图片: 
-        地址: https://res.pandateacher.com/ALQ3YKQS1677582483675.png   
+        地址: https://res.pandateacher.com/9SBLQT3H1686218018032.png  
 
     - 发言:
         谁: 吴枫
@@ -151,11 +151,10 @@ $schema: Dialog
         - |
          复制下方指令，粘贴在**新的终端**并按**回车键**运行，就能将视频保存到本地了。
          ```python
-         you-get https://www.bilibili.com/bangumi/play/ss33981
+         you-get https://www.bilibili.com/video/BV1dK4y1u7eS/
          ```        
-
     - 图片: 
-        地址: https://res.pandateacher.com/IKPZNJYX1674115453179.png
+        地址: https://res.pandateacher.com/K9YKNZL31686218379686.png
     - 发言:
         谁: 吴枫
         说:
@@ -168,4 +167,54 @@ $schema: Dialog
         说:
         - 现在你就能看到刚刚下载的视频了。
     - 图片: 
-        地址: https://res.pandateacher.com/ELHVVSWA1674115453412.png
+        地址: https://res.pandateacher.com/M5FOMQS61686294279332.png
+
+    - 发言:
+        谁: 吴枫
+        说:
+        - 但是你有时会发现，如果下载了 flv 的视频格式，没法直接打开，这时候需要我们转换视频格式。
+        - 不用担心，针对这个问题有非常多免费的工具可以帮助处理。
+        - |
+         例如这个👇复制下方链接粘贴在谷歌浏览器中，按回车键。
+         ```python
+         www.xunjieshipin.com
+         ```
+    - 图片: 
+        地址: https://res.pandateacher.com/9K8JKBON1674116467013.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 接下来找到【在线转换-- FLV 转 MP4】。
+    - 图片: 
+        地址: https://res.pandateacher.com/4IZF1LBA1674116471851.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 接下来在该页面上传文件。
+    - 图片: 
+        地址: https://res.pandateacher.com/P94FL1UQ1674116471636.png
+
+    - 发言:
+        谁: 吴枫
+        说:
+        - 稍等一会，等待视频转换好后选择下载。
+    - 图片: 
+        地址: https://res.pandateacher.com/2MU6N2K11674116467159.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 在弹出的网页中，点击视频**右下角的三个小点***，选择【下载】，然后在网页左下角打开文件。
+    - 图片: 
+        地址: https://res.pandateacher.com/R12IJQR21674116469962.png
+    - 发言:
+        谁: 吴枫
+        说:
+        - 在弹出的播放器设置界面，点击【推荐设置--完成】，就可以播放下载好的视频了。
+    - 图片: 
+        地址: https://res.pandateacher.com/LIMHMVOX1674116468627.png
+
+    - 发言:
+        谁: 吴枫
+        说:
+        - 当然，你也可以通过【下载其他的视频播放软件】来支持更多视频格式的播放。
+               
