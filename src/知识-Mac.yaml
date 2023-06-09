@@ -247,7 +247,7 @@ $schema: Dialog
                 谁: 吴枫
                 说:
                 - 不用担心，我已经为你准备好了备选方案。
-                - ｜
+                - |
                  请你重新打开一个终端，输入下方任一代码。
                  ```python
                  you-get --insecure https://www.bilibili.com/bangumi/play/ep340226
