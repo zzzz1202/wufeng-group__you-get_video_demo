@@ -220,7 +220,7 @@ $schema: Dialog
         - |
          复制下方指令，粘贴在**新的终端**并按**回车键**运行，就能将视频保存到本地了。
          ```python
-         you-get https://www.bilibili.com/bangumi/play/ss33981
+         you-get https://www.bilibili.com/video/BV1dK4y1u7eS
          ```
         - 你成功下载视频了吗？
     - 单选:
